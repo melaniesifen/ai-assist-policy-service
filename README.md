@@ -27,12 +27,21 @@ Callers may pass content fields for future classifier integration, but this MVP 
 
 Trusted principals are tenant-scoped strings in the form `tenantId:userId`. Decision metadata is allowlisted to known scalar operational fields such as `sessionId`, `resourceId`, `provider`, `connector`, `contextMode`, `actionId`, and `operation`; arbitrary nested metadata is dropped.
 
-## Tests
 
-Run:
+## Testing And Coverage
+
+Run the unit tests with either command:
 
 ```sh
 node --test
+npm test
 ```
 
-The test suite uses `node:test` and installs no packages.
+View the built-in coverage report in the terminal:
+
+```sh
+node --experimental-test-coverage --test
+npm run coverage
+```
+
+The coverage command uses Node's built-in test runner and prints a text report. If later tooling writes HTML, LCOV, TAP, JUnit, or build output, those generated paths are ignored by `.gitignore`.
