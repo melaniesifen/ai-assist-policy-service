@@ -27,6 +27,9 @@ Callers may pass content fields for future classifier integration, but this MVP 
 
 Trusted principals are tenant-scoped strings in the form `tenantId:userId`. Decision metadata is allowlisted to known scalar operational fields such as `sessionId`, `resourceId`, `provider`, `connector`, `contextMode`, `actionId`, and `operation`; arbitrary nested metadata is dropped.
 
+## Task Breakdown
+
+Implementation tasks are tracked in [TASKS.md](TASKS.md). Update the checkboxes there in the same change that implements or verifies a task.
 
 ## Testing And Coverage
 

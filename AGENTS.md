@@ -21,3 +21,16 @@
 ## Review Notes
 
 Before committing, review whether any path stores raw content, weakens public-launch gates, or permits untrusted use without explicit controls.
+
+## Commit Messages
+
+All commits in this repo must use this format:
+
+```text
+docs/feat/fix/(or another appropriate type): title of change
+
+problem: <description of problem>
+solution: <description of solution>
+impact: <impact of this change>
+reference: <reference to this change in the docs if applicable>
+```
