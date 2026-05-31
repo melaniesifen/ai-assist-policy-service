@@ -1,0 +1,9 @@
+[project]
+name = "ai-assist-policy-service"
+version = "0.1.0"
+description = "Trusted-user policy boundary for the AI Assist Platform."
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.unittest]
+start-directory = "tests"

@@ -22,7 +22,10 @@ Relevant LLD:
 
 ## Architecture Tasks Pending
 
-- [ ] REPO-001: Decide final language, runtime, package manager, framework, package layout, migration cost, deployment target, and test strategy for this repo.
+- Approved direction: migrate from the temporary Node.js ESM bootstrap to Python.
+- Migration gate: Do not continue broad new feature work until the Python migration is completed or explicitly deferred.
+- [x] REPO-001: Decide final language, runtime, package manager, framework, package layout, migration cost, deployment target, and test strategy for this repo.
+- [x] REPO-002: Migrate policy service to a Python package layout with equivalent trusted-user MVP decisions, fail-closed behavior, metadata-only audit output, tests, coverage workflow, and repo docs.
 - [ ] SAFE-001: Document product terms or acceptable-use requirement before broader distribution.
 - [ ] SAFE-002: Define and implement the production policy-check interface used before provider calls and proposed action creation.
 - [ ] SAFE-002: Add blocked-request metadata model with `tenantId`, `userId`, `requestId`, `correlationId`, policy category, decision, and timestamp, with no raw content by default.

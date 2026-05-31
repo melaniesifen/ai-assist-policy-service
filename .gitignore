@@ -1,8 +1,15 @@
 prompts/
 feedback/
 node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 coverage/
+htmlcov/
 .coverage/
+.coverage.*
 .nyc_output/
 .c8/
 test-results/

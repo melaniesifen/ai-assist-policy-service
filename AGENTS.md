@@ -7,7 +7,7 @@
 ## Agent Instructions
 
 - Read `README.md`, `ai-assist-platform-context.md`, and `../ai-assist-architecture/lld-operations-safety.md` before changing behavior.
-- Trusted-user mode must be explicit. Do not silently treat it as public-launch safe.
+- Trusted-user mode must be explicit. Missing policy mode is invalid configuration, not an implicit trusted-user deployment.
 - Public/untrusted mode should block or fail closed until real policy checks, tenant-aware limits, and abuse workflows exist.
 - Store and return metadata-only policy decisions. Do not retain raw prompts, document text, model responses, screenshots, OCR, accessibility trees, provider keys, or OAuth tokens.
 - Keep policy categories and decision results stable and typed.
@@ -15,8 +15,9 @@
 
 ## Commands
 
-- Run tests with `node --test`.
-- `npm` may not be available in this environment; prefer the direct Node command.
+- Run tests with `PYTHONPATH=src python3 -m unittest discover -s tests`.
+- Run stdlib coverage with `PYTHONPATH=src python3 -m trace --count --summary --coverdir coverage --module unittest discover -s tests`.
+- Keep runtime code stdlib-only unless a future task explicitly adds repo-local dependency management.
 
 ## Review Notes
 
