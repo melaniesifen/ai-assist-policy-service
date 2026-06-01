@@ -4,6 +4,8 @@ Update this file as implementation progresses. Check off completed tasks in the 
 
 Canonical source: `../ai-assist-architecture/implementation-task-breakdown.md`.
 
+Cross-cutting `SAFE-*`, `OPS-*`, and `E2E-*` entries listed below are policy-service-specific decompositions of the workspace tasks. They cover this repo's policy decision, metadata-only audit, fail-closed, and verification responsibilities only.
+
 Relevant LLD:
 
 - `../ai-assist-architecture/lld-operations-safety.md`
